@@ -41,5 +41,5 @@ Such a research line involves an interdisciplinary effort that counts with the s
 
 
 <p align="center">
-  <img width="640" height="165" src="https://ehcolombo.github.io/images/spacetime.png">
+  <img width="640" height="165" src="https://ehcolombo.github.io/images/strikingImage_plankton_smooth.png">
 </p>
