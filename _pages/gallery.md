@@ -6,6 +6,9 @@ author_profile: true
 redirect_from:
   - /gallery.html
 ---
+<p align="center">
+    <img width="499" src="https://ehcolombo.github.io/images/cover_Colomboetal.png">
+</p>
 <div style="width: 100%; overflow: hidden;">
     <div style="width: 50%; float: left;"> 
     <div style="max-width: 80%;">
