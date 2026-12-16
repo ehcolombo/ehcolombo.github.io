@@ -7,7 +7,7 @@ redirect_from:
   - /gallery.html
 ---
 <p align="center">
-    <img width="499" src="https://ehcolombo.github.io/images/plankton.png">
+    <img width="499" src="https://ehcolombo.github.io/images/cover_Colomboetal.png">
 </p>
 <p align="center">
     Cover of the issue of <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014411">PLOS Computational Biology</a>.
